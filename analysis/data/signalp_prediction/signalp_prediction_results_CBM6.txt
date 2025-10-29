@@ -1,0 +1,7 @@
+# SignalP-6.0	Organism: Other	Timestamp: 20251008161907
+# ID	Prediction	OTHER	SP(Sec/SPI)	LIPO(Sec/SPII)	TAT(Tat/SPI)	TATLIPO(Tat/SPII)	PILIN(Sec/SPIII)	CS Position
+AAG02560.1 xylanase Xyn10L _Fibrobacter succinogenes subsp. succinogenes S85_	SP	0.000232	0.999114	0.000154	0.000180	0.000153	0.000140	CS pos: 25-26. Pr: 0.6050
+ACX75386.1 Carbohydrate binding family 6 _Fibrobacter succinogenes subsp. succinogenes S85_	SP	0.000259	0.999059	0.000184	0.000179	0.000161	0.000145	CS pos: 28-29. Pr: 0.9466
+ADL25544.1 xylanase XynB _Fibrobacter succinogenes subsp. succinogenes S85_	SP	0.000372	0.998815	0.000243	0.000200	0.000184	0.000165	CS pos: 28-29. Pr: 0.9269
+AAG36765.1 family 10 glycosyl hydrolase XynE _Fibrobacter succinogenes subsp. succinogenes S85_	SP	0.000259	0.999059	0.000184	0.000179	0.000161	0.000145	CS pos: 28-29. Pr: 0.9466
+ACX75387.1 glycoside hydrolase family 10 _Fibrobacter succinogenes subsp. succinogenes S85_	SP	0.000372	0.998815	0.000243	0.000200	0.000184	0.000165	CS pos: 28-29. Pr: 0.9269

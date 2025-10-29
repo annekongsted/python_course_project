@@ -1,0 +1,25 @@
+# SignalP-6.0	Organism: Other	Timestamp: 20251008103501
+# ID	Prediction	OTHER	SP(Sec/SPI)	LIPO(Sec/SPII)	TAT(Tat/SPI)	TATLIPO(Tat/SPII)	PILIN(Sec/SPIII)	CS Position
+AHF24951.1 endo-1,4-beta-xylanase _uncultured bacterium Contig1477_	SP	0.107554	0.652195	0.236824	0.001875	0.000819	0.000716	CS pos: 37-38. Pr: 0.6221
+AHF25127.1 endo-1,4-beta-xylanase _uncultured bacterium Contig54_	SP	0.000309	0.998754	0.000252	0.000217	0.000212	0.000204	CS pos: 20-21. Pr: 0.9817
+AHF25376.1 endo-1,4-beta-xylanase _uncultured bacterium Contig20b_	SP	0.000275	0.998855	0.000237	0.000208	0.000200	0.000192	CS pos: 23-24. Pr: 0.8714
+AHF25644.1 endo-1,4-beta-xylanase _uncultured bacterium Contigcl_24_	SP	0.000252	0.998918	0.000226	0.000202	0.000188	0.000180	CS pos: 22-23. Pr: 0.9711
+AHF25691.1 endo-1,4-beta-xylanase _uncultured bacterium Contigcl_38_	SP	0.000263	0.998986	0.000208	0.000184	0.000172	0.000170	CS pos: 23-24. Pr: 0.9755
+AHF26081.1 endo-1,4-beta-xylanase _uncultured bacterium Contigcl_1764b_	SP	0.000523	0.538772	0.459856	0.000301	0.000282	0.000230	CS pos: 23-24. Pr: 0.4976
+AHF26235.1 endo-1,4-beta-xylanase _uncultured bacterium Contigcl_1794_	SP	0.000634	0.633052	0.365467	0.000305	0.000283	0.000236	CS pos: 23-24. Pr: 0.5958
+AHF26303.1 endo-1,4-beta-xylanase _uncultured bacterium Contig1588_n_1603_cl_	SP	0.000184	0.999166	0.000156	0.000163	0.000144	0.000135	CS pos: 23-24. Pr: 0.9781
+SIP63166.1 Endo-1,4-beta-xylanase A precursor _EC 3.2.1.8_ _uncultured bacterium_	SP	0.000267	0.999000	0.000181	0.000175	0.000169	0.000156	CS pos: 22-23. Pr: 0.9783
+SIP63303.1 Endo-1,4-beta-xylanase A precursor _EC 3.2.1.8_, CBM22-GH10 _uncultured bacterium_	LIPO	0.000454	0.485407	0.513561	0.000223	0.000184	0.000159	CS pos: 16-17. Pr: 0.4882
+QMV44559.1 1,4-beta-xylanase _Cohnella cholangitidis_	SP	0.000249	0.999092	0.000177	0.000176	0.000157	0.000137	CS pos: 32-33. Pr: 0.9559
+QTE68895.1 endo-1,4-beta-xylanase _Clostridiales bacterium_	SP	0.000296	0.998931	0.000206	0.000220	0.000167	0.000155	CS pos: 23-24. Pr: 0.8927
+QZD55047.1 endo-1,4-beta-xylanase _Glycomyces sp. TRM65418_	TAT	0.000010	0.000027	0.000002	0.989633	0.010300	0.000000	CS pos: 48-49. Pr: 0.7627
+QZN84637.1 endo-1,4-beta-xylanase _Cellulomonas sp. C5510_	OTHER	0.978599	0.021050	0.000161	0.000063	0.000044	0.000123	
+WNJ97394.1 endo-1,4-beta-xylanase _Vibrio ruber_	SP	0.000464	0.998755	0.000223	0.000208	0.000167	0.000157	CS pos: 40-41. Pr: 0.9712
+BFF26966.1 hypothetical protein GCM10025732_49310 _Glycomyces mayteni_	TAT	0.000000	0.000004	0.000000	0.999534	0.000450	0.000000	CS pos: 42-43. Pr: 0.8510
+CAK9709143.1 CBM22-GH10 _uncultured bacterium_	SP	0.000270	0.999114	0.000175	0.000166	0.000131	0.000128	CS pos: 22-23. Pr: 0.9337
+CAK9709470.1 CBM22-GH10 _uncultured bacterium_	SP	0.005790	0.885436	0.107086	0.000903	0.000431	0.000338	CS pos: 41-42. Pr: 0.8596
+BAF93205.1 xylanase _uncultured bacterium_	SP	0.000256	0.999054	0.000172	0.000191	0.000177	0.000151	CS pos: 30-31. Pr: 0.9751
+AHF24178.1 endo-1,4-beta-xylanase _uncultured bacterium Contig1831_	LIPO	0.000407	0.272654	0.726416	0.000182	0.000190	0.000148	CS pos: 17-18. Pr: 0.7052
+AHF24999.1 endo-1,4-beta-xylanase _uncultured bacterium Contig33_	LIPO	0.000534	0.493881	0.504975	0.000253	0.000182	0.000162	CS pos: 17-18. Pr: 0.4650
+AHF25590.1 endo-1,4-beta-xylanase _uncultured bacterium Contigcl_22_	SP	0.000651	0.555667	0.442680	0.000417	0.000307	0.000240	CS pos: 35-36. Pr: 0.5182
+AIF25908.1 putative glycosyl hydrolase family 10 _uncultured bacterium Ad_010_C07_	SP	0.000770	0.560005	0.438352	0.000338	0.000279	0.000231	CS pos: 30-31. Pr: 0.4671

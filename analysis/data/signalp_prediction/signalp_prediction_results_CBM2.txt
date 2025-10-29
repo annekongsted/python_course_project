@@ -1,0 +1,173 @@
+# SignalP-6.0	Organism: Other	Timestamp: 20251008082918
+# ID	Prediction	OTHER	SP(Sec/SPI)	LIPO(Sec/SPII)	TAT(Tat/SPI)	TATLIPO(Tat/SPII)	PILIN(Sec/SPIII)	CS Position
+WIM94067.1 endo-1,4-beta-xylanase _Actinoplanes oblitus_	SP	0.001641	0.996780	0.000276	0.000645	0.000339	0.000271	CS pos: 30-31. Pr: 0.9655
+AAZ56956.1 xylanase. Glycosyl Hydrolase family 10 _Thermobifida fusca YX_	SP	0.003460	0.876722	0.004135	0.114711	0.000663	0.000282	CS pos: 38-39. Pr: 0.8294
+AAZ76373.1 beta 1,4-xylanase _Cellulomonas fimi ATCC 484_	SP	0.000424	0.998670	0.000259	0.000266	0.000193	0.000162	CS pos: 40-41. Pr: 0.9692
+ABX71815.1 xylanase _Streptomyces sp. S9_	SP	0.002058	0.941394	0.002458	0.053259	0.000522	0.000280	CS pos: 38-39. Pr: 0.8816
+ACU38894.1 Endo-1,4-beta-xylanase _Actinosynnema mirum DSM 43827_	SP	0.000681	0.998527	0.000250	0.000187	0.000171	0.000166	CS pos: 28-29. Pr: 0.8716
+ACU73278.1 glycoside hydrolase family 10 _Catenulispora acidiphila DSM 44928_	SP	0.003614	0.994283	0.001064	0.000579	0.000239	0.000201	CS pos: 40-41. Pr: 0.9400
+ACU95608.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Saccharomonospora viridis DSM 43017_	SP	0.000332	0.998932	0.000187	0.000207	0.000169	0.000145	CS pos: 44-45. Pr: 0.9671
+ACV08397.1 glycoside hydrolase family 10 _Jonesia denitrificans DSM 20603_	SP	0.000480	0.998545	0.000225	0.000336	0.000223	0.000186	CS pos: 25-26. Pr: 0.7261
+ADI10429.1 beta-1,4-xylanase _Streptomyces bingchenggensis BCW-1_	SP	0.000478	0.998723	0.000266	0.000181	0.000162	0.000156	CS pos: 41-42. Pr: 0.9646
+AEB44914.1 endo-1,4-beta-xylanase _Micromonospora maris AB-18-032_	SP	0.000338	0.998926	0.000190	0.000198	0.000161	0.000140	CS pos: 41-42. Pr: 0.9679
+AEI11559.1 glycoside hydrolase family 10 _Cellulomonas gilvus ATCC 13127_	SP	0.000421	0.998753	0.000215	0.000237	0.000198	0.000162	CS pos: 40-41. Pr: 0.9668
+AFO59749.1 xylanase _Streptomyces sp. NH_	SP	0.000369	0.998124	0.000848	0.000268	0.000210	0.000154	CS pos: 29-30. Pr: 0.9522
+AGL15291.1 endo-1,4-beta-xylanase _Actinoplanes sp. N902-109_	SP	0.000528	0.998650	0.000220	0.000252	0.000181	0.000152	CS pos: 42-43. Pr: 0.9664
+AGL16179.1 secreted endo-1,4-beta-xylanase _Actinoplanes sp. N902-109_	OTHER	0.994302	0.005714	0.000011	0.000010	0.000005	0.000009	
+AGZ41884.1 endo-1,4-beta-xylanase _Actinoplanes friuliensis DSM 7358_	SP	0.000815	0.997963	0.000241	0.000436	0.000281	0.000227	CS pos: 38-39. Pr: 0.9131
+AIT37787.1 beta-1,4-xylanase _Streptomyces mexicanus_	SP	0.001377	0.974995	0.000347	0.022647	0.000359	0.000250	CS pos: 30-31. Pr: 0.9147
+CUM41022.1 Endo-1,4-beta-xylanase A precursor _Streptomyces venezuelae_	SP	0.000231	0.999077	0.000178	0.000197	0.000161	0.000142	CS pos: 26-27. Pr: 0.9744
+BAU85473.1 endo-1,4-beta-xylanase A precursor _Streptomyces laurentii_	OTHER	0.936602	0.061531	0.000858	0.000382	0.000206	0.000424	
+ANC30737.1 Exoglucanase_xylanase precursor _Isoptericola dokdonensis DS-3_	SP	0.004839	0.794249	0.000883	0.198123	0.001577	0.000312	CS pos: 43-44. Pr: 0.7406
+SBT40439.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Micromonospora auratinigra_	SP	0.081100	0.916269	0.001382	0.000579	0.000339	0.000323	CS pos: 43-44. Pr: 0.8603
+SBT43408.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Micromonospora auratinigra_	SP	0.069874	0.920967	0.001760	0.006429	0.000584	0.000358	CS pos: 41-42. Pr: 0.8575
+SBV30774.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Micromonospora krabiensis_	SP	0.000633	0.998322	0.000229	0.000406	0.000201	0.000166	CS pos: 44-45. Pr: 0.9580
+SCG35776.1 endo-1,4-beta-xylanase _Micromonospora rifamycinica_	SP	0.004578	0.984642	0.002997	0.007034	0.000410	0.000300	CS pos: 38-39. Pr: 0.8790
+SCG44351.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Micromonospora rifamycinica_	SP	0.005358	0.993617	0.000279	0.000309	0.000206	0.000187	CS pos: 44-45. Pr: 0.9240
+SCG45506.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Micromonospora rifamycinica_	SP	0.004110	0.977332	0.003510	0.014189	0.000494	0.000322	CS pos: 33-34. Pr: 0.9224
+SCG74204.1 endo-1,4-beta-xylanase _Micromonospora rifamycinica_	SP	0.015951	0.962241	0.002516	0.018289	0.000667	0.000326	CS pos: 41-42. Pr: 0.8717
+SCG43173.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Micromonospora coxensis_	SP	0.000465	0.998657	0.000196	0.000290	0.000194	0.000160	CS pos: 44-45. Pr: 0.9583
+SCG75130.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Micromonospora coxensis_	SP	0.001787	0.995568	0.000426	0.001693	0.000274	0.000219	CS pos: 39-40. Pr: 0.9321
+SCG75831.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Micromonospora coxensis_	SP	0.003550	0.840697	0.000778	0.153499	0.001168	0.000275	CS pos: 43-44. Pr: 0.7798
+SDS46588.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Actinoplanes derwentensis_	SP	0.072691	0.924253	0.001788	0.000652	0.000315	0.000273	CS pos: 36-37. Pr: 0.8657
+SDT81289.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Actinoplanes derwentensis_	SP	0.000654	0.998077	0.000264	0.000509	0.000254	0.000201	CS pos: 30-31. Pr: 0.9642
+APU13146.1 beta-1,4-xylanase _Actinoalloteichus fjordicus_	SP	0.037278	0.942711	0.015185	0.003523	0.000752	0.000530	CS pos: 38-39. Pr: 0.8565
+ASE07955.1 endo-1,4-beta-xylanase _Jonesia denitrificans_	SP	0.001213	0.997818	0.000218	0.000359	0.000201	0.000174	CS pos: 47-48. Pr: 0.8106
+ASR55790.1 1,4-beta-xylanase _Cellulomonas sp. PSBB021_	SP	0.000431	0.998586	0.000212	0.000326	0.000225	0.000178	CS pos: 33-34. Pr: 0.9708
+ASW57754.1 1,4-beta-xylanase _Plantactinospora sp. KBS50_	SP	0.000960	0.998016	0.000215	0.000380	0.000217	0.000186	CS pos: 43-44. Pr: 0.9639
+AUS81041.1 endo-1,4-beta-xylanase _Actinoalloteichus sp. AHMU CJ021_	SP	0.089318	0.906471	0.003321	0.000324	0.000261	0.000262	CS pos: 25-26. Pr: 0.8022
+AVV40966.1 endo-1,4-beta-xylanase _Streptomyces sp. P3_	SP	0.001833	0.997155	0.000202	0.000397	0.000206	0.000171	CS pos: 43-44. Pr: 0.9548
+AWD75431.1 xylanase, partial _uncultured bacterium_	OTHER	1.000000	0.000000	0.000000	0.000000	0.000000	0.000000	
+AWS42501.1 1,4-beta-xylanase _Streptosporangium sp. _caverna__	SP	0.000556	0.998592	0.000195	0.000252	0.000201	0.000177	CS pos: 44-45. Pr: 0.9570
+AWT42747.1 1,4-beta-xylanase _Streptomyces actuosus_	SP	0.001303	0.974473	0.000453	0.023190	0.000327	0.000236	CS pos: 39-40. Pr: 0.9213
+AWT44980.1 endo-1,4-beta-xylanase _Streptomyces actuosus_	SP	0.000442	0.998673	0.000215	0.000266	0.000208	0.000179	CS pos: 33-34. Pr: 0.9709
+AXG76568.1 1,4-beta-xylanase _Streptomyces paludis_	SP	0.017338	0.973646	0.000673	0.007540	0.000495	0.000310	CS pos: 48-49. Pr: 0.9229
+AXG82460.1 endo-1,4-beta-xylanase _Streptomyces paludis_	SP	0.001365	0.997745	0.000247	0.000259	0.000194	0.000174	CS pos: 45-46. Pr: 0.9569
+AXI77219.1 1,4-beta-xylanase _Peterkaempfera bronchialis_	SP	0.000537	0.998383	0.000216	0.000356	0.000247	0.000194	CS pos: 36-37. Pr: 0.9681
+AYA20697.1 1,4-beta-xylanase _Streptomyces fradiae_	SP	0.020990	0.815159	0.002812	0.154551	0.006161	0.000322	CS pos: 52-53. Pr: 0.7551
+AYY14900.1 endo-1,4-beta-xylanase _Actinobacteria bacterium YIM 96077_	SP	0.001001	0.997663	0.000370	0.000393	0.000276	0.000261	CS pos: 30-31. Pr: 0.9676
+AZM46760.1 endo-1,4-beta-xylanase _Streptomyces sp. WAC 06738_	SP	0.000403	0.998706	0.000220	0.000283	0.000186	0.000149	CS pos: 32-33. Pr: 0.9649
+BBH70690.1 beta-xylanase _Actinoplanes sp. OR16_	SP	0.000672	0.998124	0.000269	0.000408	0.000264	0.000217	CS pos: 33-34. Pr: 0.9695
+QBC98613.1 endo-1,4-beta-D-xylanase, partial _Allostreptomyces psammosilenae_	SP	0.005334	0.988502	0.001761	0.003779	0.000350	0.000238	CS pos: 37-38. Pr: 0.9423
+QBI56661.1 Exoglucanase_xylanase precursor _Streptomonospora litoralis_	SP	0.002324	0.995823	0.000371	0.000986	0.000264	0.000212	CS pos: 45-46. Pr: 0.9480
+QCB93557.1 1,4-beta-xylanase _Cellulomonas shaoxiangyii_	SP	0.006551	0.992156	0.000324	0.000494	0.000236	0.000208	CS pos: 35-36. Pr: 0.9428
+QEV40582.1 endo-1,4-beta-xylanase _Streptomyces nodosus_	SP	0.000416	0.998614	0.000200	0.000351	0.000208	0.000168	CS pos: 35-36. Pr: 0.9644
+QFZ17894.1 1,4-beta-xylanase _Saccharothrix syringae_	SP	0.000725	0.998113	0.000267	0.000375	0.000259	0.000218	CS pos: 34-35. Pr: 0.9659
+QFZ21470.1 1,4-beta-xylanase _Saccharothrix syringae_	SP	0.340362	0.655926	0.001730	0.001046	0.000422	0.000490	CS pos: 35-36. Pr: 0.5105
+QGN47909.1 cellulase family glycosylhydrolase _Micromonospora sp. WMMC415_	SP	0.000326	0.998961	0.000175	0.000220	0.000168	0.000142	CS pos: 44-45. Pr: 0.9659
+QGQ20732.1 1,4-beta-xylanase _Cellulomonas sp. JZ18_	SP	0.000360	0.998937	0.000177	0.000192	0.000161	0.000138	CS pos: 41-42. Pr: 0.9701
+QGZ49080.1 endo-1,4-beta-xylanase _Streptomyces sp. QHH-9511_	SP	0.000280	0.998873	0.000217	0.000201	0.000199	0.000169	CS pos: 23-24. Pr: 0.9750
+BCB77571.1 beta-xylanase _Phytohabitans flavus_	SP	0.254733	0.731142	0.003912	0.008373	0.001409	0.000435	CS pos: 58-59. Pr: 0.6419
+QIS75255.1 1,4-beta-xylanase _Streptomyces sp. DSM 40868_	SP	0.000888	0.997609	0.000430	0.000485	0.000309	0.000256	CS pos: 32-33. Pr: 0.9680
+QKV68710.1 endo-1,4-beta-xylanase _Streptomyces harbinensis_	SP	0.000495	0.997163	0.001452	0.000443	0.000232	0.000178	CS pos: 29-30. Pr: 0.9617
+QKW32019.1 endo-1,4-beta-xylanase _Nocardiopsis flavescens_	SP	0.000362	0.997526	0.001467	0.000245	0.000209	0.000177	CS pos: 31-32. Pr: 0.9695
+QKV73344.1 endo-1,4-beta-xylanase _Amycolatopsis sp. Hca4_	SP	0.062143	0.933155	0.002327	0.001808	0.000301	0.000246	CS pos: 29-30. Pr: 0.8660
+QKV80032.1 endo-1,4-beta-xylanase _Amycolatopsis sp. Hca4_	SP	0.000681	0.998399	0.000219	0.000285	0.000199	0.000173	CS pos: 43-44. Pr: 0.9567
+QKW38399.1 endo-1,4-beta-xylanase _Actinomadura sp. NAK00032_	SP	0.000313	0.998953	0.000171	0.000204	0.000171	0.000151	CS pos: 28-29. Pr: 0.9738
+QMU70152.1 glycoside hydrolase _Streptacidiphilus sp. P02-A3a_	SP	0.000548	0.998296	0.000330	0.000338	0.000257	0.000201	CS pos: 32-33. Pr: 0.9632
+QNP61864.1 endo-1,4-beta-xylanase _Streptomyces genisteinicus_	SP	0.011148	0.977200	0.001472	0.007205	0.001447	0.001503	CS pos: 33-34. Pr: 0.9609
+BCL25826.1 beta-xylanase _Streptomyces aurantiacus_	SP	0.044438	0.694966	0.010559	0.222162	0.027512	0.000362	CS pos: 58-59. Pr: 0.6084
+BBA97309.1 putative endo-1,4-beta-xylanase _Actinacidiphila reveromycinica_	SP	0.000336	0.998857	0.000179	0.000244	0.000199	0.000162	CS pos: 35-36. Pr: 0.9714
+QQQ79348.1 endo-1,4-beta-xylanase _Saccharothrix sp. 6-C_	SP	0.000315	0.998969	0.000167	0.000216	0.000168	0.000142	CS pos: 31-32. Pr: 0.9736
+QQQ80637.1 endo-1,4-beta-xylanase _Saccharothrix sp. 6-C_	OTHER	0.999940	0.000046	0.000021	0.000001	0.000000	0.000010	
+QSB13529.1 endo-1,4-beta-xylanase _Natronosporangium hydrolyticum_	SP	0.010150	0.988458	0.000514	0.000329	0.000265	0.000257	CS pos: 32-33. Pr: 0.9507
+QSB16832.1 endo-1,4-beta-xylanase _Natronosporangium hydrolyticum_	SP	0.011825	0.788746	0.016481	0.173257	0.009177	0.000499	CS pos: 40-41. Pr: 0.6984
+BCJ47895.1 beta-xylanase _Actinoplanes ianthinogenes_	SP	0.002621	0.726342	0.001155	0.268501	0.001047	0.000314	CS pos: 33-34. Pr: 0.6896
+BCJ62405.1 beta-xylanase _Micromonospora endophytica_	SP	0.002356	0.982746	0.000362	0.013836	0.000389	0.000264	CS pos: 39-40. Pr: 0.9361
+QUQ64633.1 Exoglucanase_xylanase _Kutzneria sp. CA-103260_	SP	0.000355	0.998866	0.000187	0.000229	0.000177	0.000151	CS pos: 33-34. Pr: 0.9624
+QUX31372.1 endo-1,4-beta-xylanase _Nocardiopsis akebiae_	SP	0.000623	0.998053	0.000457	0.000393	0.000229	0.000189	CS pos: 35-36. Pr: 0.8913
+QVI64913.1 endo-1,4-beta-xylanase _Cellulomonas fengjieae_	SP	0.000425	0.998696	0.000209	0.000275	0.000194	0.000154	CS pos: 35-36. Pr: 0.9636
+QWC15132.1 endo-1,4-beta-xylanase _Cellulomonas dongxiuzhuiae_	SP	0.012235	0.984688	0.000559	0.001567	0.000476	0.000429	CS pos: 36-37. Pr: 0.9290
+QXE36924.1 endo-1,4-beta-xylanase _Streptomyces sp. GMY02_	SP	0.000312	0.998967	0.000185	0.000193	0.000174	0.000155	CS pos: 33-34. Pr: 0.9737
+QZD55073.1 endo-1,4-beta-xylanase _Glycomyces sp. TRM65418_	SP	0.007512	0.824183	0.004486	0.160828	0.002603	0.000376	CS pos: 34-35. Pr: 0.7778
+UAB93522.1 endo-1,4-beta-xylanase _Dactylosporangium vinaceum_	SP	0.007990	0.989341	0.000608	0.000871	0.000566	0.000584	CS pos: 30-31. Pr: 0.9683
+UAB94481.1 endo-1,4-beta-xylanase _Dactylosporangium vinaceum_	SP	0.000698	0.998249	0.000231	0.000352	0.000225	0.000190	CS pos: 36-37. Pr: 0.8557
+UCM91182.1 endo-1,4-beta-xylanase _Streptomyces marincola_	SP	0.000382	0.998830	0.000229	0.000196	0.000162	0.000148	CS pos: 44-45. Pr: 0.9715
+UED87774.1 endo-1,4-beta-xylanase _Streptomyces profundus_	SP	0.000586	0.998502	0.000222	0.000285	0.000203	0.000173	CS pos: 44-45. Pr: 0.9632
+UIX31397.1 endo-1,4-beta-xylanase _Streptomyces sp. GQFP_	SP	0.000240	0.999056	0.000182	0.000191	0.000157	0.000141	CS pos: 26-27. Pr: 0.9705
+UJP40639.1 endo-1,4-beta-xylanase _Cellulomonas palmilytica_	SP	0.001951	0.993964	0.000340	0.002996	0.000398	0.000298	CS pos: 37-38. Pr: 0.9567
+UPT22355.1 endo-1,4-beta-xylanase _Thermobifida alba_	SP	0.000449	0.998711	0.000240	0.000214	0.000187	0.000154	CS pos: 35-36. Pr: 0.9681
+UQU62195.1 endo-1,4-beta-xylanase _Couchioplanes caeruleus_	SP	0.000475	0.998489	0.000235	0.000300	0.000248	0.000209	CS pos: 34-35. Pr: 0.9687
+USQ83020.1 endo-1,4-beta-xylanase _Streptomyces phaeoluteigriseus_	OTHER	0.960078	0.038269	0.000783	0.000258	0.000170	0.000427	
+USX53211.1 endo-1,4-beta-xylanase _Lentzea sp. HUAS12_	SP	0.000755	0.998101	0.000259	0.000355	0.000259	0.000227	CS pos: 34-35. Pr: 0.9679
+USY22810.1 endo-1,4-beta-xylanase _Nocardiopsis exhalans_	SP	0.000329	0.998873	0.000198	0.000225	0.000174	0.000145	CS pos: 31-32. Pr: 0.9718
+UUI71722.1 endo-1,4-beta-xylanase _Cellulomonas xiejunii_	SP	0.000571	0.998263	0.000271	0.000349	0.000278	0.000237	CS pos: 34-35. Pr: 0.9712
+UVS76526.1 Exoglucanase_xylanase precursor _Actinokineospora sp. UTMC 2448_	SP	0.003764	0.992191	0.000457	0.002920	0.000364	0.000274	CS pos: 39-40. Pr: 0.8204
+UVS79217.1 Endo-1,4-beta-xylanase A precursor _Actinokineospora sp. UTMC 2448_	SP	0.002808	0.994762	0.001230	0.000605	0.000302	0.000252	CS pos: 37-38. Pr: 0.9143
+UWE13561.1 endo-1,4-beta-xylanase _Actinacidiphila bryophytorum_	OTHER	1.000000	0.000021	0.000000	0.000000	0.000000	0.000000	
+UWZ51807.1 endo-1,4-beta-xylanase _Dactylosporangium aurantiacum_	SP	0.001699	0.991943	0.000296	0.005459	0.000330	0.000245	CS pos: 31-32. Pr: 0.9595
+UWZ58167.1 endo-1,4-beta-xylanase _Dactylosporangium aurantiacum_	SP	0.012681	0.982666	0.001076	0.002957	0.000329	0.000241	CS pos: 38-39. Pr: 0.9290
+UYQ65201.1 endo-1,4-beta-xylanase _Streptomyces peucetius_	SP	0.001954	0.993214	0.000307	0.003836	0.000371	0.000265	CS pos: 36-37. Pr: 0.9506
+UZN01883.1 endo-1,4-beta-xylanase _Cellulomonas sp. S1-8_	SP	0.005421	0.991314	0.000445	0.002171	0.000346	0.000270	CS pos: 30-31. Pr: 0.9632
+UZN03274.1 endo-1,4-beta-xylanase _Cellulomonas sp. S1-8_	SP	0.000571	0.998643	0.000188	0.000224	0.000179	0.000157	CS pos: 38-39. Pr: 0.9530
+WAE70808.1 endo-1,4-beta-xylanase _Streptomonospora nanhaiensis_	SP	0.002361	0.960569	0.002956	0.033301	0.000490	0.000279	CS pos: 35-36. Pr: 0.4560
+WBB50324.1 endo-1,4-beta-xylanase _Verrucosispora sp. WMMA2044_	OTHER	1.000000	0.000009	0.000000	0.000000	0.000000	0.000000	
+WBB50615.1 endo-1,4-beta-xylanase _Verrucosispora sp. WMMA2044_	SP	0.001427	0.997249	0.000271	0.000496	0.000296	0.000238	CS pos: 45-46. Pr: 0.9568
+WBB80595.1 endo-1,4-beta-xylanase _Micromonospora sp. WMMD882_	SP	0.000602	0.998557	0.000213	0.000251	0.000186	0.000161	CS pos: 43-44. Pr: 0.9626
+WBB82301.1 endo-1,4-beta-xylanase _Micromonospora sp. WMMD882_	OTHER	1.000000	0.000001	0.000000	0.000000	0.000000	0.000000	
+WBB87360.1 endo-1,4-beta-xylanase _Micromonospora sp. WMMC264_	SP	0.241434	0.749839	0.001416	0.006340	0.000637	0.000321	CS pos: 44-45. Pr: 0.6198
+WBO79845.1 endo-1,4-beta-xylanase _Streptomyces berlinensis_	SP	0.000587	0.998452	0.000209	0.000345	0.000194	0.000167	CS pos: 40-41. Pr: 0.9623
+WCN04742.1 endo-1,4-beta-xylanase _Streptomyces sp. M92_	SP	0.000411	0.998677	0.000235	0.000261	0.000209	0.000174	CS pos: 31-32. Pr: 0.9659
+WEH15791.1 endo-1,4-beta-xylanase _Streptomyces sp. VNUA24_	SP	0.000528	0.998522	0.000203	0.000327	0.000214	0.000178	CS pos: 35-36. Pr: 0.9842
+WEH39091.1 endo-1,4-beta-xylanase _Streptomyces sp. AM 2-1-1_	SP	0.006365	0.940541	0.000692	0.051337	0.000753	0.000289	CS pos: 46-47. Pr: 0.8919
+WFE28697.1 endo-1,4-beta-xylanase _Solwaraspora sp. WMMD791_	SP	0.000519	0.998639	0.000216	0.000249	0.000189	0.000163	CS pos: 40-41. Pr: 0.9696
+WFE56220.1 endo-1,4-beta-xylanase _Micromonospora sp. WMMD712_	SP	0.018218	0.936002	0.002228	0.042751	0.000505	0.000239	CS pos: 33-34. Pr: 0.8748
+WHM40742.1 endo-1,4-beta-xylanase _Streptomyces sp. BPTC-684_	SP	0.066569	0.920572	0.005563	0.005408	0.001288	0.000570	CS pos: 41-42. Pr: 0.8765
+WIM93492.1 endo-1,4-beta-xylanase _Actinoplanes oblitus_	SP	0.001073	0.997663	0.000277	0.000408	0.000301	0.000240	CS pos: 37-38. Pr: 0.9502
+WJK42109.1 endo-1,4-beta-xylanase _Solwaraspora sp. WMMA2056_	SP	0.003017	0.991049	0.002090	0.003062	0.000422	0.000322	CS pos: 33-34. Pr: 0.9428
+BEL02076.1 endo-1,4-beta-xylanase _Actinoplanes sichuanensis_	SP	0.000789	0.997977	0.000252	0.000473	0.000266	0.000210	CS pos: 30-31. Pr: 0.9672
+WKT60027.1 endo-1,4-beta-xylanase _Microbulbifer thermotolerans_	SP	0.000233	0.999114	0.000169	0.000170	0.000160	0.000153	CS pos: 23-24. Pr: 0.4476
+WLS44407.1 endo-1,4-beta-xylanase _Micromonospora profundi_	SP	0.000596	0.998459	0.000201	0.000303	0.000225	0.000179	CS pos: 36-37. Pr: 0.9701
+WNF00145.1 endo-1,4-beta-xylanase _Streptomyces luomodiensis_	SP	0.053313	0.942508	0.000923	0.002091	0.000672	0.000495	CS pos: 50-51. Pr: 0.8902
+WNI19864.1 endo-1,4-beta-xylanase _Actinacidiphila sp. ITFR-21_	SP	0.000274	0.999013	0.000172	0.000191	0.000172	0.000149	CS pos: 19-20. Pr: 0.9754
+WNM29680.1 endo-1,4-beta-xylanase _Streptomyces sp. Li-HN-5-11_	SP	0.000713	0.998297	0.000243	0.000329	0.000220	0.000182	CS pos: 47-48. Pr: 0.9548
+WNW42299.1 endo-1,4-beta-xylanase _Streptomyces sp. Li-HN-5-13_	OTHER	0.722071	0.275336	0.001333	0.000670	0.000288	0.000297	
+WPP29576.1 endo-1,4-beta-xylanase _Streptomyces sp. CL7_	SP	0.004412	0.735939	0.001570	0.252234	0.005542	0.000282	CS pos: 53-54. Pr: 0.6823
+WRZ34167.1 endo-1,4-beta-xylanase _Streptomyces phaeochromogenes_	SP	0.021668	0.904615	0.072646	0.000459	0.000314	0.000283	CS pos: 27-28. Pr: 0.8357
+WUX95169.1 endo-1,4-beta-xylanase _Streptomyces sp. NBC_01422_	SP	0.002931	0.995769	0.000322	0.000504	0.000236	0.000202	CS pos: 45-46. Pr: 0.9526
+WVK86029.1 endo-1,4-beta-xylanase _Dactylosporangium sp. AC04546_	SP	0.001677	0.996725	0.000263	0.000803	0.000281	0.000228	CS pos: 29-30. Pr: 0.6385
+BFE50568.1 endo-1,4-beta-xylanase _Saccharothrix mutabilis subsp. capreolus_	SP	0.000668	0.998121	0.000261	0.000411	0.000282	0.000225	CS pos: 34-35. Pr: 0.9652
+BFE61924.1 hypothetical protein GCM10020063_064500 _Dactylosporangium thailandense_	SP	0.000342	0.998959	0.000178	0.000193	0.000179	0.000150	CS pos: 27-28. Pr: 0.9711
+BFE72965.1 hypothetical protein GCM10020092_062660 _Actinoplanes digitatis_	OTHER	1.000000	0.000000	0.000000	0.000000	0.000000	0.000000	
+BEK71155.1 hypothetical protein KPHV_83820 _Kitasatospora purpeofusca_	SP	0.000999	0.993820	0.000263	0.004341	0.000301	0.000235	CS pos: 43-44. Pr: 0.9485
+WVW66106.1 endo-1,4-beta-xylanase _Streptomyces sp. SCSIO 75703_	SP	0.000837	0.997295	0.000432	0.000798	0.000346	0.000262	CS pos: 32-33. Pr: 0.9354
+XBP94996.1 endo-1,4-beta-xylanase _Micromonospora sp. CCTCC AA 2012012_	SP	0.014663	0.974211	0.001195	0.009313	0.000332	0.000260	CS pos: 40-41. Pr: 0.9055
+XCX21770.1 endo-1,4-beta-xylanase _Saccharothrix sp. HUAS TT1_	SP	0.001556	0.996947	0.000281	0.000538	0.000356	0.000280	CS pos: 36-37. Pr: 0.9450
+XEM49856.1 endo-1,4-beta-xylanase _Amycolatopsis sp. cg9_	SP	0.000368	0.998766	0.000194	0.000246	0.000206	0.000171	CS pos: 31-32. Pr: 0.9713
+XHM93423.1 endo-1,4-beta-xylanase _Peterkaempfera podocarpi_	SP	0.000456	0.998654	0.000216	0.000302	0.000202	0.000163	CS pos: 39-40. Pr: 0.9710
+XIG79076.1 1,4-beta-xylanase _Streptomyces sp. SGAir0957_	SP	0.000359	0.998807	0.000218	0.000240	0.000191	0.000160	CS pos: 35-36. Pr: 0.9693
+BFU45461.1 endo-1,4-beta-xylanase _Krasilnikovia sp. MM14-A1004_	SP	0.000378	0.998810	0.000183	0.000225	0.000200	0.000179	CS pos: 25-26. Pr: 0.9587
+BFV55681.1 endo-1,4-beta-xylanase _Kitasatospora sp. CMC57_	SP	0.002323	0.615515	0.000534	0.379093	0.002301	0.000222	CS pos: 46-47. Pr: 0.5732
+XLX04937.1 endo-1,4-beta-xylanase _Streptomyces flavusporus_	SP	0.103057	0.843055	0.027860	0.022608	0.003060	0.000364	CS pos: 60-61. Pr: 0.7361
+XPI92775.1 endo-1,4-beta-xylanase _Isoptericola jiangsuensis_	SP	0.020472	0.766841	0.018710	0.190410	0.003121	0.000430	CS pos: 35-36. Pr: 0.6457
+XQV85994.1 endo-1,4-beta-xylanase _Micromonospora sp. WMMD729_	SP	0.003413	0.988127	0.000434	0.007404	0.000358	0.000249	CS pos: 42-43. Pr: 0.9465
+XRC76841.1 endo-1,4-beta-xylanase _Streptomyces xinghaiensis_	SP	0.000433	0.998819	0.000184	0.000212	0.000171	0.000150	CS pos: 42-43. Pr: 0.9655
+XRE12662.1 endo-1,4-beta-xylanase _Promicromonospora sp. MS192_	SP	0.001970	0.974386	0.000479	0.022567	0.000335	0.000235	CS pos: 43-44. Pr: 0.9071
+XRK03603.1 endo-1,4-beta-xylanase _Sphaerisporangium viridialbum_	TAT	0.005589	0.474310	0.001525	0.503201	0.015140	0.000219	CS pos: 45-46. Pr: 0.3100
+XRQ04534.1 endo-1,4-beta-xylanase _Actinomadura welshii_	SP	0.000300	0.999013	0.000171	0.000197	0.000162	0.000142	CS pos: 28-29. Pr: 0.9639
+BFZ96890.1 endo-1,4-beta-xylanase _Microbispora bryophytorum_	SP	0.077932	0.694918	0.006143	0.201997	0.018641	0.000352	CS pos: 44-45. Pr: 0.5699
+BFZ97528.1 endo-1,4-beta-xylanase _Microbispora bryophytorum_	SP	0.000865	0.998095	0.000232	0.000330	0.000250	0.000200	CS pos: 44-45. Pr: 0.9498
+BFZ99194.1 hypothetical protein GCM10027611_44450 _Microbispora bryophytorum_	SP	0.005170	0.993713	0.000291	0.000335	0.000252	0.000213	CS pos: 42-43. Pr: 0.9455
+BGB08626.1 endo-1,4-beta-xylanase _Plantactinospora endophytica_	SP	0.002210	0.995939	0.000388	0.000977	0.000261	0.000207	CS pos: 44-45. Pr: 0.9461
+XSC40328.1 endo-1,4-beta-xylanase _Dactylosporangium sp. McL0621_	SP	0.023163	0.966196	0.001563	0.008126	0.000581	0.000342	CS pos: 41-42. Pr: 0.8822
+XTR34327.1 endo-1,4-beta-xylanase _Micromonospora sp. JCM 30529_	SP	0.002376	0.995692	0.000260	0.001206	0.000255	0.000195	CS pos: 44-45. Pr: 0.9558
+AAC45554.1 Xys1 _Streptomyces halstedii_	SP	0.001802	0.997080	0.000386	0.000309	0.000207	0.000194	CS pos: 45-46. Pr: 0.9567
+CAB02654.1 beta-1,4-endoxylanase _Thermobifida alba_	SP	0.003460	0.876715	0.004135	0.114711	0.000663	0.000282	CS pos: 38-39. Pr: 0.8294
+ACM41799.1 beta-1,4-endo-xylanase precursor _Demequina sp. JK4_	SP	0.000341	0.998846	0.000200	0.000235	0.000194	0.000160	CS pos: 35-36. Pr: 0.9704
+ACZ31456.1 Endo-1,4-beta-xylanase _Xylanimonas cellulosilytica DSM 15894_	SP	0.000391	0.998661	0.000249	0.000255	0.000223	0.000189	CS pos: 32-33. Pr: 0.9719
+ADE37527.1 xylanase _Streptomyces megasporus_	SP	0.000331	0.998907	0.000196	0.000197	0.000182	0.000158	CS pos: 36-37. Pr: 0.9747
+ADG88850.1 glycoside hydrolase family 10 _Thermobispora bispora DSM 43833_	SP	0.000995	0.997796	0.000311	0.000409	0.000245	0.000215	CS pos: 33-34. Pr: 0.9280
+ADK32573.1 beta-1,4-xylanase _Microbispora corallina_	SP	0.003823	0.690966	0.294541	0.009421	0.000895	0.000335	CS pos: 40-41. Pr: 0.6462
+ADZ99362.1 xylanase _Streptomyces megasporus_	SP	0.035796	0.928002	0.001102	0.032711	0.001864	0.000528	CS pos: 49-50. Pr: 0.8538
+AEA30147.1 exoglucanase _Cellulomonas fimi ATCC 484_	SP	0.011430	0.973127	0.000648	0.014044	0.000456	0.000287	CS pos: 42-43. Pr: 0.9164
+AEE44238.1 Endo-1,4-beta-xylanase _Cellulomonas fimi ATCC 484_	SP	0.007157	0.797163	0.002321	0.191903	0.001106	0.000318	CS pos: 34-35. Pr: 0.7409
+SBT46217.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Micromonospora narathiwatensis_	SP	0.057842	0.920789	0.000826	0.019656	0.000584	0.000281	CS pos: 44-45. Pr: 0.8349
+SCG64092.1 endo-1,4-beta-xylanase _glycosyl hydrolase family 10_ _Micromonospora echinaurantiaca_	SP	0.002320	0.978693	0.000409	0.017980	0.000350	0.000226	CS pos: 43-44. Pr: 0.9280
+ASW56866.1 1,4-beta-xylanase _Plantactinospora sp. KBS50_	SP	0.001333	0.996149	0.000271	0.001770	0.000261	0.000196	CS pos: 44-45. Pr: 0.9565
+QDY08449.1 1,4-beta-xylanase _Micromonospora sp. HM134_	SP	0.000695	0.998496	0.000200	0.000246	0.000181	0.000157	CS pos: 43-44. Pr: 0.9433
+QEV37859.1 1,4-beta-xylanase _Streptomyces nodosus_	TAT	0.018118	0.383726	0.003167	0.540902	0.053813	0.000258	CS pos: 54-55. Pr: 0.4136
+QHT56371.1 endo-1,4-beta-xylanase _Cellulomonas sp. H30R-01_	SP	0.145604	0.650868	0.020660	0.174572	0.007895	0.000382	CS pos: 67-68. Pr: 0.0244
+QIJ64256.1 endo-1,4-beta-xylanase _Streptomyces sp. JB150_	SP	0.000490	0.998569	0.000216	0.000312	0.000217	0.000181	CS pos: 33-34. Pr: 0.9719
+QQQ79176.1 endo-1,4-beta-xylanase _Saccharothrix sp. 6-C_	SP	0.007139	0.816101	0.000519	0.175486	0.000435	0.000286	CS pos: 34-35. Pr: 0.7193
+WNO62799.1 endo-1,4-beta-xylanase _Streptomyces sp. AM2-3-1_	SP	0.001625	0.996937	0.000367	0.000530	0.000292	0.000236	CS pos: 46-47. Pr: 0.9541
+WVK80123.1 endo-1,4-beta-xylanase _Dactylosporangium sp. AC04546_	SP	0.000502	0.998520	0.000213	0.000326	0.000216	0.000180	CS pos: 34-35. Pr: 0.9713
