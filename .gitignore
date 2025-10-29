@@ -1,0 +1,9 @@
+# Ignore results
+analysis/results/
+
+# Ignore extracted and prediction data
+analysis/data/extracted_linkers_clc/
+analysis/data/signalp_prediction/
+
+# Ignore pycache
+__pycache__/
